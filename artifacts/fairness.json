@@ -1,0 +1,142 @@
+{
+  "threshold_used": 0.05,
+  "min_deaths_threshold": 10,
+  "by_sex": [
+    {
+      "group": "Female",
+      "n_patients": 545,
+      "n_admissions": 1314,
+      "n_deaths": 26,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.895,
+      "sensitivity_at_5pct": 0.692,
+      "false_alarm_rate_at_5pct": 0.125
+    },
+    {
+      "group": "Male",
+      "n_patients": 455,
+      "n_admissions": 975,
+      "n_deaths": 26,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.843,
+      "sensitivity_at_5pct": 0.538,
+      "false_alarm_rate_at_5pct": 0.124
+    }
+  ],
+  "by_age_group": [
+    {
+      "group": "18\u201344",
+      "n_patients": 311,
+      "n_admissions": 640,
+      "n_deaths": 3,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.995,
+      "sensitivity_at_5pct": 0.667,
+      "false_alarm_rate_at_5pct": 0.008
+    },
+    {
+      "group": "45\u201364",
+      "n_patients": 318,
+      "n_admissions": 658,
+      "n_deaths": 12,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.895,
+      "sensitivity_at_5pct": 0.583,
+      "false_alarm_rate_at_5pct": 0.06
+    },
+    {
+      "group": "65\u201379",
+      "n_patients": 259,
+      "n_admissions": 553,
+      "n_deaths": 15,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.802,
+      "sensitivity_at_5pct": 0.6,
+      "false_alarm_rate_at_5pct": 0.145
+    },
+    {
+      "group": "80+",
+      "n_patients": 184,
+      "n_admissions": 438,
+      "n_deaths": 22,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.728,
+      "sensitivity_at_5pct": 0.636,
+      "false_alarm_rate_at_5pct": 0.377
+    }
+  ],
+  "by_ethnic_group": [
+    {
+      "group": "Asian",
+      "n_patients": 36,
+      "n_admissions": 96,
+      "n_deaths": 1,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.863,
+      "sensitivity_at_5pct": 0.0,
+      "false_alarm_rate_at_5pct": 0.116
+    },
+    {
+      "group": "Black / African American",
+      "n_patients": 133,
+      "n_admissions": 387,
+      "n_deaths": 4,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.954,
+      "sensitivity_at_5pct": 0.75,
+      "false_alarm_rate_at_5pct": 0.044
+    },
+    {
+      "group": "Hispanic / Latino",
+      "n_patients": 43,
+      "n_admissions": 82,
+      "n_deaths": 2,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.938,
+      "sensitivity_at_5pct": 0.5,
+      "false_alarm_rate_at_5pct": 0.037
+    },
+    {
+      "group": "Other",
+      "n_patients": 73,
+      "n_admissions": 125,
+      "n_deaths": 1,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.968,
+      "sensitivity_at_5pct": 1.0,
+      "false_alarm_rate_at_5pct": 0.105
+    },
+    {
+      "group": "Unknown / Declined",
+      "n_patients": 68,
+      "n_admissions": 81,
+      "n_deaths": 5,
+      "too_small_to_judge": true,
+      "status": "Too small to judge (<10 deaths)",
+      "auroc": 0.882,
+      "sensitivity_at_5pct": 1.0,
+      "false_alarm_rate_at_5pct": 0.434
+    },
+    {
+      "group": "White",
+      "n_patients": 689,
+      "n_admissions": 1518,
+      "n_deaths": 39,
+      "too_small_to_judge": false,
+      "status": "Enough deaths (>=10)",
+      "auroc": 0.839,
+      "sensitivity_at_5pct": 0.564,
+      "false_alarm_rate_at_5pct": 0.137
+    }
+  ]
+}

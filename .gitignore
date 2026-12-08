@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Raw and processed data (never upload to GitHub)
+data/
+artifacts/test_predictions.parquet
+deploy_bundle/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
